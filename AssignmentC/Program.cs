@@ -6,7 +6,7 @@ using static System.Runtime.InteropServices.JavaScript.JSType;
 
 
 
-#region Question 1ذ
+#region Question 1
 //Q1 . Create a Book class with a Title (string) and Pages (int). Create a Book object and store it in a variable of type object. Print it.
 Book book = new Book("C# Basics", 300);
 object obj = book;
